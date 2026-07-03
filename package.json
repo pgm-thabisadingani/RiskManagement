@@ -45,7 +45,8 @@
         "auth": {
           "kind": "xsuaa"
         }
-      }
+      },
+      "html5-repo": true
     }
   },
   "workspaces": [
