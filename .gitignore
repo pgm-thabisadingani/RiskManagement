@@ -3,6 +3,17 @@ target/
 _out/
 gen/
 
+# Generated CAP files
+.gen/
+
+# Environment files
+env/
+.env
+.env.*
+
+# BAS / VS Code settings
+.vscode/
+
 .cdsrc-private.json
 default-*.json
 *.sqlite
